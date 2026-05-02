@@ -1,0 +1,55 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Data files (use Git LFS for files > 100MB) ---
+# Track structure but exclude raw data dumps from git history
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.parquet
+data/raw/*.zip
+*.sqlite
+*.db
+
+# --- Operating system ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE / editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Build / dist ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Logs / outputs ---
+*.log
+.cache/
+.pytest_cache/
+
+# --- Secrets ---
+.env
+.env.local
+*.key
+*.pem
+credentials.json
